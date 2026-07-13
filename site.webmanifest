@@ -1,0 +1,12 @@
+{
+  "name": "FORMA РЕМОНТА",
+  "short_name": "FORMA",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#1d352d",
+  "icons": [
+    { "src": "/public/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

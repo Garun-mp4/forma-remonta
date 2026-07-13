@@ -1,0 +1,13 @@
+{
+  "name": "forma-remonta-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Коммерческий лендинг FORMA РЕМОНТА для публикации на Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check scripts/main.js && node --check api/send-lead.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
