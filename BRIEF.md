@@ -316,7 +316,7 @@ FORMA РЕМОНТА.
 
 Демонстрационные контактные данные для портфолио:
 
-Телефон: +7 (495) 128-46-70
+Телефон: +7 (996) 504-50-94
 Электронная почта: [hello@forma-remonta.ru](mailto:hello@forma-remonta.ru)
 Адрес: Москва, улица Архитектора Щусева, 5, офис 214
 График работы: понедельник–суббота, с 09:00 до 20:00
@@ -332,10 +332,10 @@ FORMA РЕМОНТА.
 Ссылки на Telegram, WhatsApp, социальные сети и карты:
 
 Telegram:
-https://t.me/forma_remonta_demo
+https://t.me/Garun_mp4
 
 WhatsApp:
-https://wa.me/74951284670
+https://wa.me/79898945850
 
 VK:
 https://vk.com/forma_remonta_demo

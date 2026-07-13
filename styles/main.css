@@ -430,7 +430,7 @@ body.menu-open .mobile-actions { opacity: 0; pointer-events: none; }
 .contacts__layout { display: grid; grid-template-columns: .55fr 1.45fr; gap: clamp(50px, 8vw, 120px); align-items: end; }
 .contacts__layout h2 { margin-bottom: 14px; }
 .contacts__layout > div:first-child > p:last-child { color: var(--color-ink-soft); }
-.contacts__grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid var(--color-line); }
+.contacts__grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-top: 1px solid var(--color-line); }
 .contacts__grid > div { display: grid; align-content: start; padding: 24px 25px 0 0; }
 .contacts__grid span { margin-bottom: 11px; color: var(--color-ink-soft); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
 .contacts__grid a { font-weight: 600; line-height: 1.35; }
@@ -487,7 +487,7 @@ body.menu-open .mobile-actions { opacity: 0; pointer-events: none; }
   .scope-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .timeline { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .team-photo { order: -1; }
-  .contacts__grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .contacts__grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .site-footer__top { grid-template-columns: 1fr 1fr; padding-block: 42px; }
   .site-footer__socials { justify-content: flex-start; grid-column: 1/-1; }
 }
